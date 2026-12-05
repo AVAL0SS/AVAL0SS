@@ -1,0 +1,44 @@
+# Hola, soy Diego Avalos 👋
+
+**Analista de Revenue Growth Management en Coca-Cola Andina** · Ingeniero Civil Industrial, mención Informática (Universidad de La Frontera)
+
+Trabajo en pricing y promociones de consumo masivo. Uso datos, automatización e IA para convertir información comercial en decisiones de precio, y me interesa sobre todo integrar la IA en los procesos comerciales.
+
+📍 Santiago, Chile &nbsp;·&nbsp; 🗣️ Español nativo, inglés avanzado
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-diego--avalos--p-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-avalos-p)
+
+---
+
+## 🚀 Proyectos
+
+| Proyecto | Qué hace | Stack |
+|---|---|---|
+| **[Armador PC](https://github.com/AVAL0SS/armador-pc)** · [ver demo](https://aval0ss.github.io/armador-pc/) | Arma un PC gamer con precios en vivo de SoloTodo: revisa la compatibilidad entre piezas, compara el total con tu presupuesto y trae un asistente con Claude que sugiere y cambia piezas. | HTML, JavaScript, API de SoloTodo, Claude API |
+
+## 💼 Lo que construyo en el trabajo
+
+El código de estas herramientas pertenece a cada empresa, así que no está publicado aquí.
+
+- **Seguimiento de promociones en Power BI**: dashboard de combos que se actualiza solo con pipelines de Microsoft Fabric.
+- **Price gap multicanal**: herramienta en Python que relaciona la brecha de precio entre canales con el volumen, con simulador. Fue la base de mi proyecto de título.
+- **Flujo de aprobación promocional**: Power Apps, Power Automate y Microsoft Lists, con notificaciones personalizadas por Teams.
+- **IA en el día a día**: micro apps con IA generativa y agentes en Microsoft Copilot para tareas recurrentes del equipo comercial.
+- **Machine learning de flota** (Narbus): modelo que aprende el rendimiento de combustible esperado por ruta para identificar qué conductores manejan de forma eficiente, junto con un RPA en Python para la telemetría diaria.
+
+## 🛠️ Herramientas
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat&logo=microsoft&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat&logo=powerautomate&logoColor=white)
+![Power Apps](https://img.shields.io/badge/Power%20Apps-742774?style=flat&logo=powerapps&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=flat&logo=sap&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat&logo=anthropic&logoColor=white)
+
+**Áreas:** pricing y arquitectura de precios · price gap · análisis de costos y margen · análisis promocional · business intelligence · automatización (RPA) · IA generativa
