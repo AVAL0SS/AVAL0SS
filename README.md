@@ -14,14 +14,15 @@ Trabajo en pricing y promociones de consumo masivo. Uso datos, automatización e
 
 | Proyecto | Qué hace | Stack |
 |---|---|---|
+| **[Simulador de Price Gap](https://github.com/AVAL0SS/simulador-price-gap)** · [ver demo](https://aval0ss.github.io/simulador-price-gap/) | Mi proyecto de título en Coca-Cola Andina Chile: simula cuánto volumen migra entre Tradicional y Mayoristas al cambiar un precio, con rango de confianza y efecto mes a mes. Con datos ficticios por privacidad de la empresa. | Python, pandas, Jupyter/Colab, JavaScript |
 | **[Armador PC](https://github.com/AVAL0SS/armador-pc)** · [ver demo](https://aval0ss.github.io/armador-pc/) | Arma un PC gamer con precios en vivo de SoloTodo: revisa la compatibilidad entre piezas, compara el total con tu presupuesto y trae un asistente con Claude que sugiere y cambia piezas. | HTML, JavaScript, API de SoloTodo, Claude API |
 
 ## 💼 Lo que construyo en el trabajo
 
-El código de estas herramientas pertenece a cada empresa, así que no está publicado aquí.
+El código de estas herramientas pertenece a cada empresa, así que no está publicado aquí. La excepción es el simulador de price gap, que publiqué con datos ficticios.
 
 - **Seguimiento de promociones en Power BI**: dashboard de combos que se actualiza solo con pipelines de Microsoft Fabric.
-- **Price gap multicanal**: herramienta en Python que relaciona la brecha de precio entre canales con el volumen, con simulador. Fue la base de mi proyecto de título.
+- **Price gap multicanal**: herramienta en Python que relaciona la brecha de precio entre canales con el volumen, con simulador. Fue la base de mi proyecto de título ([versión pública](https://github.com/AVAL0SS/simulador-price-gap)).
 - **Flujo de aprobación promocional**: Power Apps, Power Automate y Microsoft Lists, con notificaciones personalizadas por Teams.
 - **IA en el día a día**: micro apps con IA generativa y agentes en Microsoft Copilot para tareas recurrentes del equipo comercial.
 - **Machine learning de flota** (Narbus): modelo que aprende el rendimiento de combustible esperado por ruta para identificar qué conductores manejan de forma eficiente, junto con un RPA en Python para la telemetría diaria.
