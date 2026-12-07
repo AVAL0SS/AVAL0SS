@@ -18,6 +18,12 @@ Trabajo en pricing y promociones de consumo masivo. Uso datos, automatización e
 | **[Atribución de combustible](https://github.com/AVAL0SS/atribucion-combustible)** · [ver notebook](https://colab.research.google.com/github/AVAL0SS/atribucion-combustible/blob/main/atribucion_combustible.ipynb) | Modelo de regresión hecho en mi práctica en Narbus: cuando varios conductores manejan el mismo bus, estima cuánto combustible gasta cada uno y descuenta la dificultad de cada ruta. Con datos ficticios. | Python, statsmodels, pandas, Power BI |
 | **[Armador PC](https://github.com/AVAL0SS/armador-pc)** · [ver demo](https://aval0ss.github.io/armador-pc/) | Arma un PC gamer con precios en vivo de SoloTodo: revisa la compatibilidad entre piezas, compara el total con tu presupuesto y trae un asistente con Claude que sugiere y cambia piezas. | HTML, JavaScript, API de SoloTodo, Claude API |
 
+## 🎓 Proyectos universitarios · Machine learning
+
+| Proyecto | Qué hace | Stack |
+|---|---|---|
+| **[Detector de frutas con cámara](https://github.com/AVAL0SS/detector-frutas)** | Basado en un proyecto que hice en la universidad: una red neuronal reconoce frutas en vivo con la webcam y muestra su confianza ("85% naranja"). Incluye el flujo completo (capturar fotos, entrenar y predecir) y lo que aprendí cuando el modelo terminó reconociendo mi mano en vez de la fruta. | Python, scikit-learn (MLPClassifier), OpenCV |
+
 ## 💼 Lo que construyo en el trabajo
 
 El código de estas herramientas pertenece a cada empresa, así que no está publicado aquí. Las excepciones son el simulador de price gap y el modelo de combustible, que publiqué con datos ficticios.
