@@ -23,6 +23,7 @@ Trabajo en pricing y promociones de consumo masivo. Uso datos, automatización e
 | Proyecto | Qué hace | Stack |
 |---|---|---|
 | **[Detector de frutas con cámara](https://github.com/AVAL0SS/detector-frutas)** | Basado en un proyecto que hice en la universidad: una red neuronal reconoce frutas en vivo con la webcam y muestra su confianza ("85% naranja"). Incluye el flujo completo (capturar fotos, entrenar y predecir) y lo que aprendí cuando el modelo terminó reconociendo mi mano en vez de la fruta. | Python, scikit-learn (MLPClassifier), OpenCV |
+| **[Modelo de riesgo de crédito](https://github.com/AVAL0SS/riesgo-credito)** | Predice la probabilidad de que un cliente no pague su crédito, la convierte en un score de 300 a 999 y recomienda aprobar, revisar o rechazar. Compara regresión logística y gradient boosting con las métricas de la banca (AUC, Gini, KS). Con datos ficticios de clientes chilenos. | Python, scikit-learn, pandas, matplotlib |
 
 ## 💼 Lo que construyo en el trabajo
 
