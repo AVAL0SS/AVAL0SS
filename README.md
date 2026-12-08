@@ -39,6 +39,11 @@ El código de estas herramientas pertenece a cada empresa, así que no está pub
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![statsmodels](https://img.shields.io/badge/statsmodels-4B6E9C?style=flat)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter%20%2F%20Colab-F37626?style=flat&logo=jupyter&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
@@ -50,4 +55,4 @@ El código de estas herramientas pertenece a cada empresa, así que no está pub
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat&logo=anthropic&logoColor=white)
 
-**Áreas:** pricing y arquitectura de precios · price gap · análisis de costos y margen · análisis promocional · business intelligence · automatización (RPA) · IA generativa
+**Áreas:** pricing y arquitectura de precios · price gap · análisis de costos y margen · análisis promocional · machine learning (regresión, clasificación, riesgo de crédito, visión por computador) · business intelligence · automatización (RPA) · IA generativa
