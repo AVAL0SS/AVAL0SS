@@ -56,3 +56,18 @@ El código de estas herramientas pertenece a cada empresa, así que no está pub
 ![Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat&logo=anthropic&logoColor=white)
 
 **Áreas:** pricing y arquitectura de precios · price gap · análisis de costos y margen · análisis promocional · machine learning (regresión, clasificación, riesgo de crédito, visión por computador) · business intelligence · automatización (RPA) · IA generativa
+
+## 🎮 Fuera del trabajo
+
+Llegué a **Gran Maestro** en League of Legends (clasificatoria Solo/Dúo, servidor LAS): solo el **0,08% de los jugadores** está en Gran Maestro o más arriba. Me gusta por lo mismo que disfruto mi trabajo: revisar qué funciona y qué no, corregir rápido, coordinarme con otras personas bajo presión y mejorar con constancia.
+
+<p>
+  <img src="img/lol_rango.png" alt="Rango Gran Maestro en Solo/Dúo y Diamante III en Flexible" width="360">
+</p>
+
+<p>
+  <img src="img/lol_distribucion.png" alt="Distribución de jugadores por liga en el servidor LAS: Gran Maestro es el 0,06% y el top 0,08% acumulado" width="720">
+</p>
+
+<sub>Fuente de la distribución: <a href="https://op.gg/lol/statistics/tiers?region=las">OP.GG, estadísticas por liga (LAS)</a>, consultado el 12-12-2026.</sub>
+
